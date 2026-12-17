@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en" class="locks">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NotchSnip: screenshots, drawing and clipboard in your Mac’s notch</title>
+  <meta name="description" content="Take a screenshot, draw on what you’re looking at, or find something you copied earlier. A free Mac app that hides in the notch.">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+  <header class="top"><div class="wrap"><a class="brand" href="./"><img src="icon.png" alt="" width="28" height="28"><span>NotchSnip</span></a><nav aria-label="Pages"><a href="guide.html">User guide</a><a href="privacy.html">Privacy</a><a href="https://github.com/AbdulRafay710/notchsnip" target="_blank" rel="noopener">GitHub</a></nav></div></header>
+
+  <!-- The app's panel, made of pictures of the real one. site.js adds what can be clicked. -->
+  <div class="notch" id="notch">
+    <div class="panel" id="panel"></div>
+    <button class="cutout" id="cutout" aria-expanded="false" aria-controls="panel" aria-label="Open the demo"></button>
+  </div>
+    <p class="hint" aria-hidden="true">
+      <svg viewBox="0 0 16 16"><path d="M8 14V3M3.5 7.5L8 3l4.5 4.5"/></svg>
+      <span><span class="mouse">Go on, point at</span><span class="touch">Go on, tap</span> <span class="it">it</span><span class="named">the notch</span></span>
+    </p>
+
+  <main>
+    <div class="intro">
+      <div class="inside">
+      <h1>Your notch takes screenshots now</h1>
+      <p class="lead">Take a screenshot, draw on what you’re looking at, or find something you copied an hour ago. NotchSnip stays hidden until you point at it.</p>
+      <div class="get">
+        <a class="button" href="https://github.com/AbdulRafay710/notchsnip/releases/latest" target="_blank" rel="noopener">Download for Mac</a>
+        <p class="command"><code>brew install --cask abdulrafay710/tap/notchsnip</code><button type="button">Copy</button></p>
+      </div>
+      <div class="small">
+        <p>Free, for Macs with Apple silicon and macOS 15 or later.</p>
+        <p>The first opening takes a few extra clicks. <a href="guide.html#first-launch">See the steps</a></p>
+      </div>
+      </div>
+      <a class="more round" href="#screenshots" aria-label="See what it does"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 5.5l5 5 5-5"/></svg></a>
+    </div>
+
+    <div class="features">
+      <section class="feature" id="screenshots">
+        <div class="wrap">
+          <h2>Screenshots</h2>
+          <p>Choose the screen, an area or a window, and it’s copied. You can then crop it, write on it, copy its text, or hide details you’d rather not share.</p>
+          <p class="keys"><kbd>⌃⌥3</kbd><kbd>⌃⌥4</kbd><kbd>⌃⌥5</kbd></p>
+        </div>
+        <div class="gallery" data-plays>
+          <ul class="slides" tabindex="0" aria-label="Pictures of the screenshot tools">
+            <li><img src="images/screen-mode.jpg" alt="A whole desktop, with the Copied preview under the notch" width="800" height="520"><p><b>Entire screen.</b> Takes the screen your pointer is on.</p></li>
+            <li><img src="images/area.jpg" alt="Dragging over a chart, with its size beside the pointer" width="800" height="520"><p><b>Area.</b> Drag over the part you want.</p></li>
+            <li><img src="images/window.jpg" alt="One window chosen, with everything around it dimmed" width="800" height="520"><p><b>Window.</b> Click the one you want.</p></li>
+            <li><img src="images/menu-mode.jpg" alt="An open menu chosen, with everything around it dimmed" width="800" height="520"><p><b>Menu.</b> Open a menu first, then take it.</p></li>
+            <li><img src="images/hide.jpg" alt="An email address hidden in a screenshot, and a phone number outlined" width="904" height="588"><p><b>Hide details.</b> Finds emails and phone numbers for you.</p></li>
+            <li><img src="images/text.jpg" alt="The words in a screenshot lit up" width="904" height="588"><p><b>Copy text.</b> Pick the words right out of the picture.</p></li>
+          </ul>
+        </div>
+      </section>
+      <section class="feature" id="draw">
+        <div class="wrap">
+          <h2>Mark it up</h2>
+          <p>Use pens, shapes and a highlighter on a screenshot, or right on your screen during a call. Need more room? Turn the screen into a white or black board.</p>
+        </div>
+        <div class="gallery" data-plays>
+          <ul class="slides" tabindex="0" aria-label="Pictures of drawing">
+            <li><img src="images/view.jpg" alt="A highlight, a circle and an arrow on a screenshot" width="904" height="588"><p><b>On a screenshot.</b> Mark it up before you paste it.</p></li>
+            <li><img src="images/screen.jpg" alt="The same marks drawn over an app on the desktop" width="1000" height="650"><p><b>On your screen.</b> Draw over any app.</p></li>
+            <li><img src="images/menu.jpg" alt="The small tool menu beside the pointer" width="800" height="520"><p><b>Right-click.</b> Your tools come to the pointer.</p></li>
+            <li><img src="images/board.jpg" alt="A diagram on a whiteboard" width="800" height="520"><p><b>Whiteboard.</b> Plenty of room to think.</p></li>
+            <li><img src="images/blackboard.jpg" alt="A diagram on a blackboard" width="800" height="520"><p><b>Blackboard.</b> The same, but darker.</p></li>
+          </ul>
+        </div>
+      </section>
+      <section class="feature" id="clipboard">
+        <div class="wrap">
+          <h2>That thing you copied earlier</h2>
+          <p>It’s still here. NotchSnip keeps your last 30 copies, words and pictures, one click from being copied again. Pin the ones you’re tired of retyping.</p>
+          <p class="keys"><kbd>⌃⌥V</kbd></p>
+        </div>
+        <div class="gallery" data-plays>
+          <ul class="slides" tabindex="0" aria-label="Pictures of the clipboard">
+            <li><img src="images/clipboard.jpg" alt="Two pinned copies and the most recent ones, in a list" width="800" height="520"><p><b>Your last 30 copies.</b> Pins stay at the top.</p></li>
+            <li><img src="images/search.jpg" alt="A search for the word street, with two results" width="800" height="520"><p><b>Search.</b> Type a few letters to find it.</p></li>
+            <li><img src="images/cards.jpg" alt="The same copies shown as cards" width="800" height="520"><p><b>List or cards.</b> Pick the one you like.</p></li>
+          </ul>
+        </div>
+      </section>
+    </div>
+    <section class="private" id="privacy">
+      <div class="wrap">
+        <h2>Private by design</h2>
+        <p class="lead">NotchSnip never goes online. It has no account and no tracking. Clipboard history is off until you turn it on, and it’s gone when you quit. What you pin or save stays on your Mac.</p>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap"><a class="brand" href="./"><img src="icon.png" alt="" width="28" height="28"><span>NotchSnip</span></a><small class="made">© 2026 AbdulRafay710 · <a href="https://github.com/AbdulRafay710/notchsnip/blob/main/LICENSE" target="_blank" rel="noopener">MIT License</a></small><nav aria-label="Pages"><a href="guide.html">User guide</a><a href="privacy.html">Privacy</a><a href="https://github.com/AbdulRafay710/notchsnip" target="_blank" rel="noopener">GitHub</a></nav></div></footer>
+  <script src="site.js"></script>
+  <script src="motion.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy: NotchSnip</title>
+  <meta name="description" content="NotchSnip never goes online. What it keeps, where it keeps it, and how to delete it.">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top"><div class="wrap"><a class="brand" href="./"><img src="icon.png" alt="" width="28" height="28"><span>NotchSnip</span></a><nav aria-label="Pages"><a href="guide.html">User guide</a><a href="privacy.html" aria-current="page">Privacy</a><a href="https://github.com/AbdulRafay710/notchsnip" target="_blank" rel="noopener">GitHub</a></nav></div></header>
+  <div class="wrap doc">
+    <nav class="contents" aria-label="On this page">
+      <a href="#keeps">What it keeps</a>
+      <a href="#asks">What macOS asks</a>
+      <a href="#good-to-know">Good to know</a>
+      <a href="#delete">Delete everything</a>
+      <a href="#website">This website</a>
+    </nav>
+    <main>
+      <h1>Privacy</h1>
+      <p class="lead">NotchSnip never goes online. It has no account and no tracking, so there’s nothing for us to collect, share or sell.</p>
+<section id="keeps">
+<h2>What it keeps on your Mac</h2>
+<table>
+<tr><td>Clipboard history</td><td>Off until you turn it on. Your last 30 copies are kept in memory only, and they’re gone when you quit. Screenshots join the list even when history is off.</td></tr>
+<tr><td>Pins</td><td>Saved in a file in <code>~/Library/Application Support/NotchSnip</code>, so they survive a restart. The file isn’t encrypted. Don’t pin passwords.</td></tr>
+<tr><td>Screenshots</td><td>Copied when you take them. They become files only when you press Save or Open in Preview. Those go to the NotchSnip folder in your Pictures.</td></tr>
+<tr><td>Drawings</td><td>Kept in memory, and gone when you quit.</td></tr>
+<tr><td>Settings</td><td>Your choices, such as the panel’s look, in the app’s settings file.</td></tr>
+</table>
+</section>
+<section id="asks">
+<h2>What macOS will ask you</h2>
+<ul><li><b>Screen recording</b>, so it can take screenshots. NotchSnip looks at your screen only when you take one.</li><li><b>The clipboard</b>, if you turn on clipboard history, so it can read what you copy in other apps.</li></ul>
+<p>You can take both back at any time in System Settings, under Privacy &amp; Security.</p>
+</section>
+<section id="good-to-know">
+<h2>Good to know</h2>
+<ul><li>Copies that a password manager marks as private are skipped. Not every app marks them.</li><li>Anything you copy, screenshots included, is on your Mac’s clipboard. Other apps can read it there, and Apple’s Universal Clipboard may share it with your other devices.</li><li>Finding emails, phone numbers and text in a picture happens on your Mac, with tools that are part of macOS.</li><li>Links in the app, such as Check for Updates, open in your browser. Those pages are on GitHub, and <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub’s privacy statement</a> applies to them.</li></ul>
+</section>
+<section id="delete">
+<h2>Delete everything</h2>
+<p>Clear empties the clipboard history, and Unpin removes a pin. To remove it all, follow <a href="guide.html#uninstall">the steps in the user guide</a>.</p>
+</section>
+<section id="website">
+<h2>This website</h2>
+<p>It has no cookies and no tracking. It’s hosted by GitHub, which may record visits, such as your IP address, for security.</p>
+<p>Questions? <a href="https://github.com/AbdulRafay710/notchsnip/issues" target="_blank" rel="noopener">Ask on GitHub</a>.</p>
+<p class="small">Mac and macOS are trademarks of Apple Inc., registered in the U.S. and other countries and regions. NotchSnip isn’t made or endorsed by Apple.</p>
+<p class="small">Last changed on 16 December 2026.</p>
+</section>
+    </main>
+  </div>
+  <footer><div class="wrap"><a class="brand" href="./"><img src="icon.png" alt="" width="28" height="28"><span>NotchSnip</span></a><small class="made">© 2026 AbdulRafay710 · <a href="https://github.com/AbdulRafay710/notchsnip/blob/main/LICENSE" target="_blank" rel="noopener">MIT License</a></small><nav aria-label="Pages"><a href="guide.html">User guide</a><a href="privacy.html" aria-current="page">Privacy</a><a href="https://github.com/AbdulRafay710/notchsnip" target="_blank" rel="noopener">GitHub</a></nav></div></footer>
+  <script src="motion.js"></script>
+</body>
+</html>
