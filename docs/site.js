@@ -7,7 +7,6 @@ const tools = {
 };
 const sections = { General: ['general', 16, 80, 126, 30], Appearance: ['appearance', 16, 114, 126, 30], About: ['about', 16, 148, 126, 30] };
 const modes = { 'Entire screen': ['preview', 16, 80, 304, 34], Area: ['preview', 16, 116, 304, 34], 'Window or menu': ['preview', 16, 152, 304, 34] };
-const links = { 'Check for Updates': ['https://github.com/AbdulRafay710/NotchSnip/releases', 397, 95, 147, 25], 'User Guide': ['guide.html', 173, 145, 182, 30], Privacy: ['privacy.html', 362, 145, 182, 30] };
 
 const views = {
   capture: [560, 240, 'The Capture tab: entire screen, area, window or menu, a timer, and the last screenshot', { ...tabs, ...modes }],
@@ -21,7 +20,7 @@ const views = {
   settings: [560, 250, 'The Settings tab', { ...tabs, ...sections }],
   general: [560, 250, 'General settings: start at login, clipboard history and quit', { ...tabs, ...sections }],
   appearance: [560, 250, 'Appearance settings: camera outline, panel style and clipboard layout', { ...tabs, ...sections }],
-  about: [560, 250, 'About NotchSnip, with its version and links', { ...tabs, ...sections, ...links }],
+  about: [560, 250, 'About NotchSnip, with its version and links', { ...tabs, ...sections }],
 };
 
 const notch = document.getElementById('notch');
@@ -39,14 +38,12 @@ for (const [name, [width, height, alt, spots]] of Object.entries(views)) {
   image.src = `images/demo-${name}.png`;
   view.append(image);
   for (const [label, [target, x, y, w, h]] of Object.entries(spots)) {
-    const isLink = target.includes('.');
-    const spot = document.createElement(isLink ? 'a' : 'button');
+    const spot = document.createElement('button');
     spot.className = 'spot';
     spot.style.cssText = `--x: ${x}; --y: ${y}; --sw: ${w}; --sh: ${h}`;
     spot.setAttribute('aria-label', label);
-    if (target.startsWith('https:')) { spot.target = '_blank'; spot.rel = 'noopener'; }
-    if (isLink) spot.href = target;
-    else spot.addEventListener('click', (event) => pick(target, label, event.detail === 0));
+    spot.type = 'button';
+    spot.addEventListener('click', (event) => pick(target, label, event.detail === 0));
     view.append(spot);
   }
   panel.append(view);
