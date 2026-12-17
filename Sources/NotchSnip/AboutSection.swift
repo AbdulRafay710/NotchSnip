@@ -5,12 +5,12 @@ enum AppLink: CaseIterable {
     case website, guide, privacy, updates
 
     var url: URL {
-        let site = "https://abdulrafay710.github.io/notchsnip/"
+        let site = "https://abdulrafay710.github.io/NotchSnip/"
         return switch self {
         case .website: URL(string: site)!
         case .guide: URL(string: site + "guide.html")!
         case .privacy: URL(string: site + "privacy.html")!
-        case .updates: URL(string: "https://github.com/AbdulRafay710/notchsnip/releases")!
+        case .updates: URL(string: "https://github.com/AbdulRafay710/NotchSnip/releases")!
         }
     }
 }

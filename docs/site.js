@@ -7,7 +7,7 @@ const tools = {
 };
 const sections = { General: ['general', 16, 80, 126, 30], Appearance: ['appearance', 16, 114, 126, 30], About: ['about', 16, 148, 126, 30] };
 const modes = { 'Entire screen': ['preview', 16, 80, 304, 34], Area: ['preview', 16, 116, 304, 34], 'Window or menu': ['preview', 16, 152, 304, 34] };
-const links = { 'Check for Updates': ['https://github.com/AbdulRafay710/notchsnip/releases', 397, 95, 147, 25], 'User Guide': ['guide.html', 173, 145, 182, 30], Privacy: ['privacy.html', 362, 145, 182, 30] };
+const links = { 'Check for Updates': ['https://github.com/AbdulRafay710/NotchSnip/releases', 397, 95, 147, 25], 'User Guide': ['guide.html', 173, 145, 182, 30], Privacy: ['privacy.html', 362, 145, 182, 30] };
 
 const views = {
   capture: [560, 240, 'The Capture tab: entire screen, area, window or menu, a timer, and the last screenshot', { ...tabs, ...modes }],

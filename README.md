@@ -3,7 +3,7 @@
 <h1 align="center">NotchSnip</h1>
 
 <p align="center">Screenshots, drawing and clipboard history in your Mac’s notch.<br>
-<a href="https://abdulrafay710.github.io/notchsnip/">Website</a> · <a href="https://abdulrafay710.github.io/notchsnip/guide.html">User guide</a> · <a href="https://abdulrafay710.github.io/notchsnip/privacy.html">Privacy</a></p>
+<a href="https://abdulrafay710.github.io/NotchSnip/">Website</a> · <a href="https://abdulrafay710.github.io/NotchSnip/guide.html">User guide</a> · <a href="https://abdulrafay710.github.io/NotchSnip/privacy.html">Privacy</a></p>
 
 ![The Capture tab in the notch](docs/images/capture.jpg)
 
@@ -19,13 +19,13 @@ NotchSnip stays hidden until you point at the notch. Take a screenshot, draw on 
 
 ## Install
 
-Download the [latest release](https://github.com/AbdulRafay710/notchsnip/releases/latest), open it, and drag NotchSnip to your Applications folder. Or use Homebrew:
+Download the [latest release](https://github.com/AbdulRafay710/NotchSnip/releases/latest), open it, and drag NotchSnip to your Applications folder. Or use Homebrew:
 
 ```bash
-brew install --cask abdulrafay710/tap/notchsnip
+brew install --cask AbdulRafay710/tap/NotchSnip
 ```
 
-NotchSnip is free, for Macs with Apple silicon and macOS 15 or later. It isn’t notarized by Apple, so the first opening takes a few extra clicks. The [user guide](https://abdulrafay710.github.io/notchsnip/guide.html#first-launch) shows how.
+NotchSnip is free, for Macs with Apple silicon and macOS 15 or later. It isn’t notarized by Apple, so the first opening takes a few extra clicks. The [user guide](https://abdulrafay710.github.io/NotchSnip/guide.html#first-launch) shows how.
 
 ## Keyboard shortcuts
 
@@ -38,7 +38,7 @@ NotchSnip is free, for Macs with Apple silicon and macOS 15 or later. It isn’t
 
 ## Privacy
 
-NotchSnip never goes online. It has no account and no tracking. Clipboard history is off until you turn it on, and it’s gone when you quit. What you pin or save stays on your Mac. [More about privacy](https://abdulrafay710.github.io/notchsnip/privacy.html).
+NotchSnip never goes online. It has no account and no tracking. Clipboard history is off until you turn it on, and it’s gone when you quit. What you pin or save stays on your Mac. [More about privacy](https://abdulrafay710.github.io/NotchSnip/privacy.html).
 
 ## Build it yourself
 
